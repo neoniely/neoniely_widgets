@@ -1,0 +1,80 @@
+ <script src="https://unpkg.com/webamp@1.4.0/built/webamp.bundle.min.js"></script>
+  </head>
+  <body>
+    <div style="">
+	<div id="winamp-container"></div>
+    <script>
+const Winamp = window.Webamp;
+// All configuration options are optional.
+const webamp = new Webamp({
+    // Optional.
+    initialTracks: [
+        {
+            metaData: {
+                artist: "nicole dollanganger",
+                title: "observatory mansions",
+            },
+            url: "https://sakuraducky.github.io/audio/observatory-mansions.mp3",
+        },
+        {
+    metaData: {
+        artist: "lila ravelle",
+        title: "sweet dreams",
+    },
+    url: "https://sakuraducky.github.io/audio/sweet-dreams.mp3",
+},
+{
+            metaData: {
+                artist: "nicole dollanganger",
+                title: "don't be scared",
+            },
+            url: "https://sakuraducky.github.io//audio/Don't%20Be%20Scared%204.mp3",
+        },
+        {
+            metaData: {
+                artist: "victor butzelaar",
+                title: "birthday piano theme (out of tune)",
+            },
+            url: "https://sakuraducky.github.io/audio/birthday-piano-theme-out-of-tune.mp3",
+        },
+        {
+            metaData: {
+                artist: "gorillaz",
+                title: "el mañana",
+            },
+            url: "https://sakuraducky.github.io/audio/El%20Man%CC%83ana%204.mp3",
+        },
+        {
+            metaData: {
+                artist: "cozy st. jean",
+                title: "angels wouldn't help you",
+            },
+            url: "https://sakuraducky.github.io/audio/angels%20wouldn't%20help%20you.mp3",
+        },
+        {
+            metaData: {
+                artist: "cavetown",
+                title: "earth",
+            },
+            url: "https://sakuraducky.github.io/audio/Earth%20-%20Cavetown.mp3",
+        },
+      ],
+    initialSkin: {
+        url: "https://sakuraducky.github.io/wsz/fairytale.wsz"
+    },
+});
+webamp.renderWhenReady(document.getElementById('winamp-container'));
+</script>
+</div>
+
+<script>
+document.addEventListener("mousemove", function(e) {
+  parent.postMessage(
+    { type: "mousemove", x: e.clientX, y: e.clientY },
+    "*"
+  );
+});
+</script>
+
+  </body>
+</html>
